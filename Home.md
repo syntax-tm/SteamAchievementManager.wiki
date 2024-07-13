@@ -1,8 +1,15 @@
 <p align="center">
-
-![](img/logo/SAM_banner_white.png#gh-dark-mode-only)
-![](img/logo/SAM_banner.png#gh-light-mode-only)
-
+  <picture>
+    <source
+      srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_banner_white.png"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_banner.png"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img src="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_banner.png" width="60%" />
+  </picture>
 </p>
 
 Welcome to the SteamAchievementManager wiki!
