@@ -1,15 +1,14 @@
 <p align="center">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <picture>
     <source
-      srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_white.png"
+      srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_wide.png"
       media="(prefers-color-scheme: dark)"
     />
     <source
-      srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_black.png"
+      srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_wide_black.png"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
-    <img src="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_black.png" width="100" height="100" />
+    <img src="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_wide.png" />
   </picture>
 </p>
 
