@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="" width="5%">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <picture>
     <source
       srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_white.png"
