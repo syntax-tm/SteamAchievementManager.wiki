@@ -8,10 +8,11 @@
       srcset="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_black.png"
       media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
     />
-    <img src="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_black.png" width="150" height="150" />
+    <img src="https://raw.githubusercontent.com/wiki/syntax-tm/SteamAchievementManager/img/logo/SAM_logo_black.png" width="100" height="100" />
   </picture>
 </p>
 
+---
 
 **About**
 
