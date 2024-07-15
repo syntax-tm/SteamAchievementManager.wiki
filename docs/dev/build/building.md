@@ -5,12 +5,12 @@
     <tr>
       <td align="center">
         <a href="visual_studio" >
-          <img src="../img/ref/vs.webp" alt="vs" width="200" height="200" />
+          <img src="img/ref/vs.webp" alt="vs" width="200" height="200" />
         </a>
       </td>
       <td align="center">
         <a href="visual_studio_code">
-          <img src="../img/ref/vscode.webp" alt="vsc" width="200" height="200" />
+          <img src="img/ref/vscode.webp" alt="vsc" width="200" height="200" />
         </a>
       </td>
       <td align="center">
