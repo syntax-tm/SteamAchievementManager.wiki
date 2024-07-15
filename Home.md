@@ -24,7 +24,7 @@ Welcome to the SteamAchievementManager wiki!
 
 - [Project Structure](docs/dev/layout)
 
-#### [Building SAM](docs/dev/build//README)
+#### [Building SAM](building)
 
 <p align="center">
   <table align="center">
