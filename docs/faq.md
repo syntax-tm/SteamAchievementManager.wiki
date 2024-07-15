@@ -11,24 +11,3 @@ Some games have achievements that are no longer reasonably or actually attainabl
 ## Where are my settings saved to?
 
 By default, **SAM** stores your user settings in `%LOCALAPPDATA%\SAM` (`C:\Users\<username>\AppData\Local\SAM`). Inside are additional directories and/or files depnding on what you has been saved, cached, etc.
-
-```graphql
-.
-├── .github\                 # GitHub actions and workflows
-│   ├── build.yml            # build workflow
-│   └── create_release.yml   # release workflow
-├── docs\                    # SAM documentation
-│   ├── build.md             # build instructions
-│   ├── faq.md               # frequently asked questions
-│   └── troubleshooting.md   # troubleshooting tips
-├── resources\
-│   ├── logo\                # logo images
-│   └── screenshots\         # sample screenshots
-└── src\
-    ├── SAM\                 # SAM application project
-    ├── SAM.API\             # SAM.API project
-    ├── SAM.Core\            # SAM.Core project
-    ├── SAM.Manager\         # SAM.Manager application project
-    ├── SAM.UnitTests\       # unit test project
-    └── SAM.sln              # solution file
-```
