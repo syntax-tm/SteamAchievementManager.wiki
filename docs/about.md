@@ -4,7 +4,7 @@ The Steam Achievement Manager lets you manage achievements, stats, and more for 
 
 <p align="center">
   <a href="img/screenshots/SAM.png">
-    <img alt="SAM Screenshot" src="img/resources/screenshots/SAM.png" />
+    <img alt="SAM Screenshot" src="img/screenshots/SAM.png" />
   </a>
 </p>
 
