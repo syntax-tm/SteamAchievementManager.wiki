@@ -16,25 +16,25 @@
 
 **About**
 
-- [Summary](docs/about.md)
+- [Summary](about)
 
 **Dev**
 
-- [Project Structure](docs/dev/layout.md)
-- [Building SAM](docs/dev/build//README.md)
-  - [Visual Studio](docs/dev/build/visual_studio.md)
-  - [Visual Studio Code](docs/dev/build/visual_studio_code.md)
-  - [dotnet CLI](docs/dev/build/dotnet_cli.md)
+- [Project Structure](layout)
+- [Building SAM](building)
+  - [Visual Studio](visual_studio)
+  - [Visual Studio Code](visual_studio_code)
+  - [dotnet CLI](dotnet_cli)
 
 **Steamworks**
 
-- [Steamworks API](docs/steamworks/README.md)
+- [Steamworks API](steamworks)
 
 **Help**
 
-- [FAQ](docs/faq.md)
-- [Troubleshooting](docs/help/troubleshooting.md)
-- [Reporting Issues](docs/help/reporting_issues.md)
+- [FAQ](faq)
+- [Troubleshooting](troubleshooting)
+- [Reporting Issues](reporting_issues)
 
 **Links**
 
