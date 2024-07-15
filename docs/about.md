@@ -3,8 +3,8 @@
 The Steam Achievement Manager lets you manage achievements, stats, and more for any currently supported Steam app.
 
 <p align="center">
-  <a href="../img/screenshots/SAM.png">
-    <img alt="SAM Screenshot" src="./resources/screenshots/SAM.png" />
+  <a href="img/screenshots/SAM.png">
+    <img alt="SAM Screenshot" src="img/resources/screenshots/SAM.png" />
   </a>
 </p>
 
