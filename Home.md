@@ -18,29 +18,29 @@ Welcome to the SteamAchievementManager wiki!
 
 ### About
 
-- [Summary](docs/about.md)
+- [Summary](docs/about)
 
 ### Dev
 
-- [Project Structure](docs/dev/layout.md)
+- [Project Structure](docs/dev/layout)
 
-#### [Building SAM](docs/dev/build//README.md)
+#### [Building SAM](docs/dev/build//README)
 
 <p align="center">
   <table align="center">
     <tr>
       <td align="center">
-        <a href="./docs/dev/build/visual_studio.md" >
+        <a href="./docs/dev/build/visual_studio" >
           <img src="img/ref/vs.webp" alt="vs" width="100" height="100" />
         </a>
       </td>
       <td align="center">
-        <a href="./docs/dev/build/visual_studio_code.md">
+        <a href="./docs/dev/build/visual_studio_code">
           <img src="img/ref/vscode.webp" alt="vsc" width="100" height="100" />
         </a>
       </td>
       <td align="center">
-        <a href="./docs/dev/build/dotnet_cli.md">
+        <a href="./docs/dev/build/dotnet_cli">
           <img src="img/ref/dotnet.png" alt="dotnet" width="100" height="100" />
         </a>
       </td>
@@ -55,44 +55,44 @@ Welcome to the SteamAchievementManager wiki!
 
 #### Steamworks
 
-- [Steamworks API](docs/steamworks/Steamworks.md)
-  - [Types](docs/steamworks/types.md)
+- [Steamworks API](docs/steamworks/Steamworks)
+  - [Types](docs/steamworks/types)
 
 ##### Important Interfaces
 
-- [ISteamApps](docs/steamworks/ISteamApps.md) :purple_heart:
-- [ISteamClient](docs/steamworks/ISteamClient.md) :purple_heart:
-- [ISteamUser](docs/steamworks/ISteamUser.md) :purple_heart:
-- [ISteamUserStats](docs/steamworks/ISteamUserStats.md) :purple_heart:
+- [ISteamApps](docs/steamworks/ISteamApps) :purple_heart:
+- [ISteamClient](docs/steamworks/ISteamClient) :purple_heart:
+- [ISteamUser](docs/steamworks/ISteamUser) :purple_heart:
+- [ISteamUserStats](docs/steamworks/ISteamUserStats) :purple_heart:
 
 ##### Other Interfaces
 
-- [ISteamController](docs/steamworks/ISteamController.md)
-- [ISteamFriends](docs/steamworks/ISteamFriends.md)
-- [ISteamGameSearch](docs/steamworks/ISteamGameSearch.md)
-- [ISteamGameServer](docs/steamworks/ISteamGameServer.md)
-- [ISteamGameServerStats](docs/steamworks/ISteamGameServerStats.md)
-- [ISteamHTMLSurface](docs/steamworks/ISteamHTMLSurface.md)
-- [ISteamHTTP](docs/steamworks/ISteamHTTP.md)
-- [ISteamInput](docs/steamworks/ISteamInput.md)
-- [ISteamInventory](docs/steamworks/ISteamInventory.md)
-- [ISteamMatchmaking](docs/steamworks/ISteamMatchmaking.md)
-- [ISteamMatchmakingServers](docs/steamworks/ISteamMatchmakingServers.md)
-- [ISteamMusic](docs/steamworks/ISteamMusic.md)
-- [ISteamMusicRemote](docs/steamworks/ISteamMusicRemote.md)
-- [ISteamNetworking](docs/steamworks/ISteamNetworking.md)
-- [ISteamNetworkingFakeUDPPort](docs/steamworks/ISteamNetworkingFakeUDPPort.md)
-- [ISteamNetworkingMessages](docs/steamworks/ISteamNetworkingMessages.md)
-- [ISteamNetworkingSockets](docs/steamworks/ISteamNetworkingSockets.md)
-- [ISteamNetworkingUtils](docs/steamworks/ISteamNetworkingUtils.md)
-- [ISteamParentalSettings](docs/steamworks/ISteamParentalSettings.md)
-- [ISteamParties](docs/steamworks/ISteamParties.md)
-- [ISteamRemotePlay](docs/steamworks/ISteamRemotePlay.md)
-- [ISteamRemoteStorage](docs/steamworks/ISteamRemoteStorage.md)
-- [ISteamScreenshots](docs/steamworks/ISteamScreenshots.md)
-- [ISteamUGC](docs/steamworks/ISteamUGC.md)
-- [ISteamUtils](docs/steamworks/ISteamUtils.md)
-- [ISteamVideo](docs/steamworks/ISteamVideo.md)
+- [ISteamController](docs/steamworks/ISteamController)
+- [ISteamFriends](docs/steamworks/ISteamFriends)
+- [ISteamGameSearch](docs/steamworks/ISteamGameSearch)
+- [ISteamGameServer](docs/steamworks/ISteamGameServer)
+- [ISteamGameServerStats](docs/steamworks/ISteamGameServerStats)
+- [ISteamHTMLSurface](docs/steamworks/ISteamHTMLSurface)
+- [ISteamHTTP](docs/steamworks/ISteamHTTP)
+- [ISteamInput](docs/steamworks/ISteamInput)
+- [ISteamInventory](docs/steamworks/ISteamInventory)
+- [ISteamMatchmaking](docs/steamworks/ISteamMatchmaking)
+- [ISteamMatchmakingServers](docs/steamworks/ISteamMatchmakingServers)
+- [ISteamMusic](docs/steamworks/ISteamMusic)
+- [ISteamMusicRemote](docs/steamworks/ISteamMusicRemote)
+- [ISteamNetworking](docs/steamworks/ISteamNetworking)
+- [ISteamNetworkingFakeUDPPort](docs/steamworks/ISteamNetworkingFakeUDPPort)
+- [ISteamNetworkingMessages](docs/steamworks/ISteamNetworkingMessages)
+- [ISteamNetworkingSockets](docs/steamworks/ISteamNetworkingSockets)
+- [ISteamNetworkingUtils](docs/steamworks/ISteamNetworkingUtils)
+- [ISteamParentalSettings](docs/steamworks/ISteamParentalSettings)
+- [ISteamParties](docs/steamworks/ISteamParties)
+- [ISteamRemotePlay](docs/steamworks/ISteamRemotePlay)
+- [ISteamRemoteStorage](docs/steamworks/ISteamRemoteStorage)
+- [ISteamScreenshots](docs/steamworks/ISteamScreenshots)
+- [ISteamUGC](docs/steamworks/ISteamUGC)
+- [ISteamUtils](docs/steamworks/ISteamUtils)
+- [ISteamVideo](docs/steamworks/ISteamVideo)
 
 #### Libraries
 
@@ -101,9 +101,9 @@ Welcome to the SteamAchievementManager wiki!
 
 ### Help
 
-- [FAQ](docs/faq.md)
-- [Troubleshooting](docs/help/troubleshooting.md)
-- [Reporting Issues](docs/help/reporting_issues.md)
+- [FAQ](docs/faq)
+- [Troubleshooting](docs/help/troubleshooting)
+- [Reporting Issues](docs/help/reporting_issues)
 
 ### Links
 
