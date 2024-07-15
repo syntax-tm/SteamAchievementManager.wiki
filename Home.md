@@ -30,17 +30,17 @@ Welcome to the SteamAchievementManager wiki!
   <table align="center">
     <tr>
       <td align="center">
-        <a href="./docs/dev/build/visual_studio" >
+        <a href="visual_studio" >
           <img src="img/ref/vs.webp" alt="vs" width="100" height="100" />
         </a>
       </td>
       <td align="center">
-        <a href="./docs/dev/build/visual_studio_code">
+        <a href="visual_studio_code">
           <img src="img/ref/vscode.webp" alt="vsc" width="100" height="100" />
         </a>
       </td>
       <td align="center">
-        <a href="./docs/dev/build/dotnet_cli">
+        <a href="dotnet_cli">
           <img src="img/ref/dotnet.png" alt="dotnet" width="100" height="100" />
         </a>
       </td>
