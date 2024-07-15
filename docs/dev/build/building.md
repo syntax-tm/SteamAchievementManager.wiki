@@ -15,7 +15,7 @@
       </td>
       <td align="center">
         <a href="dotnet_cli">
-          <img src="../img/ref/dotnet.png" alt="dotnet" width="200" height="200" />
+          <img src="img/ref/dotnet.png" alt="dotnet" width="200" height="200" />
         </a>
       </td>
     </tr>
