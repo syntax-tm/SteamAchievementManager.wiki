@@ -55,7 +55,7 @@ Welcome to the SteamAchievementManager wiki!
 
 #### Steamworks
 
-- [Steamworks API](Steamworks.md)
+- [Steamworks API](docs/steamworks/Steamworks.md)
   - [Types](docs/steamworks/types.md)
 
 ##### Important Interfaces
